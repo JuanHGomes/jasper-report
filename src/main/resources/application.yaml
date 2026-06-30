@@ -1,3 +1,5 @@
 spring:
   application:
     name: jasper-report-poc
+  mongodb:
+    uri: mongodb://admin:secretpassword@localhost:27017/clientes?authSource=admin

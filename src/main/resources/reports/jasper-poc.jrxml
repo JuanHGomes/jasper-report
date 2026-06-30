@@ -1,0 +1,35 @@
+<!-- Created with Jaspersoft Studio version 7.0.6.final using JasperReports Library version 7.0.6-5d2a603fdc6b3db8f842a83383e594f41891534d  -->
+<jasperReport name="jasper-poc" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="35a13fb0-e9d8-46b5-af02-2d93c32051ab">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<parameter name="nome" class="java.lang.String"/>
+	<parameter name="cpf" class="java.lang.String"/>
+	<query language="sql"><![CDATA[]]></query>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch">
+		<element kind="staticText" uuid="9716a062-7380-4872-9cc7-2c3cdce30ec8" stretchType="NoStretch" x="122" y="0" width="310" height="78" fontSize="53.0" bold="true">
+			<text><![CDATA[CONTRATO]]></text>
+		</element>
+	</title>
+	<pageHeader height="35" splitType="Stretch"/>
+	<columnHeader height="61" splitType="Stretch"/>
+	<detail>
+		<band height="125" splitType="Stretch">
+			<element kind="textField" uuid="ed2725c3-8f3c-44f5-a207-0ce63fe2c18e" key="" x="80" y="10" width="200" height="30" fontSize="12.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$P{nome}==null?"-":$P{nome}]]></expression>
+				<property name="com.jaspersoft.studio.element.name" value="Seu nome aqui"/>
+			</element>
+			<element kind="staticText" uuid="343b6b2d-f309-426a-a003-38bc8187b78b" x="-20" y="10" width="100" height="30" fontSize="12.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[Nome]]></text>
+			</element>
+			<element kind="textField" uuid="4c076911-f70d-4026-abf0-37a20fe33ab0" x="80" y="40" width="200" height="30" fontSize="12.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$P{cpf}==null?"-":$P{cpf}]]></expression>
+			</element>
+			<element kind="staticText" uuid="b463f7a6-fa37-4608-8e4d-d8ca86e10bf6" x="-20" y="40" width="100" height="30" fontSize="12.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[CPF]]></text>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch"/>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>
